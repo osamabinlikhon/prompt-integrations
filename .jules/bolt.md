@@ -1,0 +1,3 @@
+## 2025-05-14 - Balancing Notebook Optimization with Readability
+**Learning:** In educational/tutorial Jupyter notebooks, micro-optimizations (like saving 1.5s on a `pip install` check) must be balanced against readability. Replacing a standard one-liner with a multi-line conditional block can be seen as clutter by reviewers. Additionally, Jupyter magics like `%pip` are preferred over `!pip` but have strict indentation rules.
+**Action:** For notebook optimizations, prioritize idiomatic and readable patterns like `try/except ImportError` blocks, and always ensure the `--quiet` flag is used to keep tutorial outputs clean. Prefer `%pip` where possible, but be aware of its limitations inside Python blocks.
